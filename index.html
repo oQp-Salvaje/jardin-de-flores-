@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce8">
+  <title>Un jardín para conocernos 🌷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <div class="fireflies" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Inicio">
+      <span class="brand-flower">✿</span>
+      <span>pequeños detalles</span>
+    </a>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false">
+      <span id="soundIcon">♫</span> <span id="soundText">Sonido apagado</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">UN LUGAR HECHO DE DETALLES</p>
+      <h1>Un jardín para <em>conocernos</em></h1>
+      <p class="intro-copy">Hay personas que llegan poquito a poquito y hacen que los días tengan algo diferente. Este pequeño jardín es una forma bonita de compartir algunos detalles contigo.</p>
+      <a class="discover-button" href="#garden">Pasear por el jardín <span>↓</span></a>
+      <div class="intro-sparkle sparkle-one">✧</div>
+      <div class="intro-sparkle sparkle-two">✦</div>
+    </section>
+
+    <section class="garden-section" id="garden">
+      <div class="section-heading">
+        <span class="tiny-flower">❀</span>
+        <div>
+          <p class="eyebrow">TÓMATE TU TIEMPO</p>
+          <h2>Flores con algo que decir</h2>
+        </div>
+        <span class="tiny-flower">❀</span>
+      </div>
+      <p class="garden-hint">Toca una flor para descubrir su pequeño mensaje.</p>
+
+      <div class="garden-scene">
+        <div class="sun-halo"></div>
+        <div class="distant-hill hill-left"></div>
+        <div class="distant-hill hill-right"></div>
+        <div class="garden-ground"></div>
+        <div class="garden-path"></div>
+        <div class="garden-plants" id="gardenPlants">
+          <button class="flower flower-rose" data-type="Cariño" aria-label="Abrir rosa">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head rose-head"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="flower-name">Cariño</span>
+          </button>
+          <button class="flower flower-tulip" data-type="Amistad" aria-label="Abrir tulipán">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head tulip-head"><i></i><i></i><i></i></span>
+            <span class="flower-name">Amistad</span>
+          </button>
+          <button class="flower flower-sun" data-type="Alegría" aria-label="Abrir girasol">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head sun-head"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span>
+            <span class="flower-name">Alegría</span>
+          </button>
+          <button class="flower flower-lavender" data-type="Sueños" aria-label="Abrir lavanda">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head lavender-head"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="flower-name">Sueños</span>
+          </button>
+          <button class="flower flower-daisy" data-type="Pequeñas cosas" aria-label="Abrir margarita">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head daisy-head"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span>
+            <span class="flower-name">Detalles</span>
+          </button>
+          <button class="flower flower-pink" data-type="Admiración" aria-label="Abrir flor rosa">
+            <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+            <span class="flower-head pink-head"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="flower-name">Admiración</span>
+          </button>
+        </div>
+        <div class="garden-butterfly butterfly-one">🦋</div>
+        <div class="garden-butterfly butterfly-two">🦋</div>
+        <div class="garden-bench"><span>♡</span></div>
+        <div class="garden-sign">un detalle para ti <span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="surprise-section">
+      <div class="surprise-card">
+        <div class="surprise-flower">✿</div>
+        <p class="eyebrow">UNA PEQUEÑA SORPRESA</p>
+        <h2>¿Y si dejamos que el jardín elija?</h2>
+        <p>Puede que hoy haya una frase que te alegre un poquito el día.</p>
+        <button class="surprise-button" id="surpriseButton" type="button">Descubrir un mensaje <span>✧</span></button>
+      </div>
+    </section>
+
+    <section class="question-section">
+      <div class="question-heading">
+        <p class="eyebrow">SIN PRISAS, CON CURIOSIDAD</p>
+        <h2>También podemos conocernos</h2>
+        <p>Unas preguntas sencillas para conversar y descubrir gustos, ideas y pequeñas historias.</p>
+      </div>
+      <div class="question-grid" id="questionGrid">
+        <article class="question-card">
+          <span class="question-number">01</span><span class="question-icon">☀</span>
+          <h3>¿Qué cosa sencilla siempre consigue alegrarte el día?</h3>
+          <button class="answer-button" data-question="¿Qué cosa sencilla siempre consigue alegrarte el día?">Responder</button>
+        </article>
+        <article class="question-card">
+          <span class="question-number">02</span><span class="question-icon">🎧</span>
+          <h3>¿Qué canción podrías escuchar una y otra vez?</h3>
+          <button class="answer-button" data-question="¿Qué canción podrías escuchar una y otra vez?">Responder</button>
+        </article>
+        <article class="question-card">
+          <span class="question-number">03</span><span class="question-icon">🌿</span>
+          <h3>¿Prefieres una tarde tranquila o una aventura improvisada?</h3>
+          <button class="answer-button" data-question="¿Prefieres una tarde tranquila o una aventura improvisada?">Responder</button>
+        </article>
+        <article class="question-card">
+          <span class="question-number">04</span><span class="question-icon">✨</span>
+          <h3>¿Qué te gustaría aprender o vivir algún día?</h3>
+          <button class="answer-button" data-question="¿Qué te gustaría aprender o vivir algún día?">Responder</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-flower">❀</div>
+      <h2>Las cosas bonitas también<br><em>crecen despacio.</em></h2>
+      <p>Gracias por darte una vuelta por este pequeño jardín. Ojalá te lleves una sonrisa, aunque sea pequeñita.</p>
+      <button class="note-button" id="noteButton" type="button">Dejar una notita <span>♡</span></button>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño, pétalos y un poquito de imaginación <span>♡</span></footer>
+
+  <div class="modal-backdrop" id="messageModal" aria-hidden="true">
+    <section class="message-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <div class="modal-flower" id="modalFlower">✿</div>
+      <p class="eyebrow" id="modalCategory">UN PEQUEÑO DETALLE</p>
+      <h2 id="modalTitle">Una flor, un mensaje</h2>
+      <p class="modal-message" id="modalMessage"></p>
+      <button class="modal-next" id="modalNext" type="button">Otra frase <span>↻</span></button>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="answerModal" aria-hidden="true">
+    <section class="form-modal" role="dialog" aria-modal="true" aria-labelledby="answerTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <div class="modal-flower">💌</div>
+      <p class="eyebrow">UN ESPACIO PARA COMPARTIR</p>
+      <h2 id="answerTitle">Tu respuesta</h2>
+      <p class="selected-question" id="selectedQuestion"></p>
+      <textarea id="answerInput" maxlength="500" placeholder="Escribe lo que quieras compartir..." rows="4"></textarea>
+      <button class="send-button" id="sendAnswer" type="button">Guardar respuesta <span>♡</span></button>
+      <p class="local-note" id="answerNotice">Esta versión guarda las respuestas en este dispositivo.</p>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="noteModal" aria-hidden="true">
+    <section class="form-modal" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <div class="modal-flower">🌷</div>
+      <p class="eyebrow">UNA NOTITA DEL JARDÍN</p>
+      <h2 id="noteTitle">¿Qué te gustaría decir?</h2>
+      <textarea id="noteInput" maxlength="500" placeholder="Deja aquí tu mensaje..." rows="4"></textarea>
+      <button class="send-button" id="sendNote" type="button">Dejar mi notita <span>♡</span></button>
+      <p class="local-note" id="noteNotice">Esta versión guarda las notitas en este dispositivo.</p>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
